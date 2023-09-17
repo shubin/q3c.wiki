@@ -6,7 +6,7 @@ List of new item class names:
 * item_hourglass
 * item_protection  --  pentagram of protection powerup. Please note that teamed powerups are now cycled instead of random choice as of Vanilla Q3
 
-Class names for items which should bot be normally placed on the map:
+Class names for items which should not be normally placed on the map:
 * weapon_lousy_machinegun  --  starting machinegun
 * weapon_lousy_shotgun     --  starting shotgun
 * weapon_lousy_plasmagun   --  starting plasmagun
